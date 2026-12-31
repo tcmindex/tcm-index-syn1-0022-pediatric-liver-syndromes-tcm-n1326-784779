@@ -1,0 +1,354 @@
+{
+  "domain": "Syndrome",
+  "folder_name": "Syn1_0022_儿科病证__累及肝_N1326",
+  "dimension": "病证大类×累及脏腑",
+  "draft_title": "基于中医证候演化网络与计量学的【儿科病证—累及肝】类1326个证候辨治规律横向统计综述",
+  "sample_size_N": 1326,
+  "top_core_symptoms": [
+    {
+      "symptom": "高热不退",
+      "freq": 147,
+      "pct": 11.1
+    },
+    {
+      "symptom": "神昏谵语",
+      "freq": 80,
+      "pct": 6.0
+    },
+    {
+      "symptom": "形体消瘦，面黄发枯",
+      "freq": 69,
+      "pct": 5.2
+    },
+    {
+      "symptom": "烦躁不安",
+      "freq": 69,
+      "pct": 5.2
+    },
+    {
+      "symptom": "面色萎黄或苍白",
+      "freq": 65,
+      "pct": 4.9
+    },
+    {
+      "symptom": "形体消瘦，面色萎黄",
+      "freq": 61,
+      "pct": 4.6
+    },
+    {
+      "symptom": "抽搐惊厥",
+      "freq": 52,
+      "pct": 3.9
+    },
+    {
+      "symptom": "目赤肿痛",
+      "freq": 36,
+      "pct": 2.7
+    },
+    {
+      "symptom": "喉间痰鸣",
+      "freq": 34,
+      "pct": 2.6
+    },
+    {
+      "symptom": "烦躁不安，夜啼不宁",
+      "freq": 29,
+      "pct": 2.2
+    },
+    {
+      "symptom": "惊厥抽搐",
+      "freq": 28,
+      "pct": 2.1
+    },
+    {
+      "symptom": "四肢抽搐，角弓反张",
+      "freq": 25,
+      "pct": 1.9
+    }
+  ],
+  "top_formulas": [
+    {
+      "formula": "羚角钩藤汤",
+      "freq": 141,
+      "pct": 10.6
+    },
+    {
+      "formula": "安宫牛黄丸",
+      "freq": 134,
+      "pct": 10.1
+    },
+    {
+      "formula": "紫雪丹",
+      "freq": 126,
+      "pct": 9.5
+    },
+    {
+      "formula": "肥儿丸",
+      "freq": 124,
+      "pct": 9.4
+    },
+    {
+      "formula": "清瘟败毒饮",
+      "freq": 76,
+      "pct": 5.7
+    },
+    {
+      "formula": "肥儿丸加减",
+      "freq": 75,
+      "pct": 5.7
+    },
+    {
+      "formula": "黄连温胆汤",
+      "freq": 56,
+      "pct": 4.2
+    },
+    {
+      "formula": "清营汤",
+      "freq": 56,
+      "pct": 4.2
+    },
+    {
+      "formula": "乌梅丸",
+      "freq": 52,
+      "pct": 3.9
+    },
+    {
+      "formula": "犀角地黄汤",
+      "freq": 46,
+      "pct": 3.5
+    },
+    {
+      "formula": "泻青丸",
+      "freq": 44,
+      "pct": 3.3
+    },
+    {
+      "formula": "黄连温胆汤加减",
+      "freq": 41,
+      "pct": 3.1
+    }
+  ],
+  "top_herbs": [
+    {
+      "herb": "钩藤",
+      "freq": 496,
+      "pct": 37.4
+    },
+    {
+      "herb": "黄连",
+      "freq": 483,
+      "pct": 36.4
+    },
+    {
+      "herb": "茯苓",
+      "freq": 480,
+      "pct": 36.2
+    },
+    {
+      "herb": "黄芩",
+      "freq": 442,
+      "pct": 33.3
+    },
+    {
+      "herb": "白术",
+      "freq": 402,
+      "pct": 30.3
+    },
+    {
+      "herb": "连翘",
+      "freq": 382,
+      "pct": 28.8
+    },
+    {
+      "herb": "陈皮",
+      "freq": 343,
+      "pct": 25.9
+    },
+    {
+      "herb": "生地黄",
+      "freq": 337,
+      "pct": 25.4
+    },
+    {
+      "herb": "白芍",
+      "freq": 328,
+      "pct": 24.7
+    },
+    {
+      "herb": "神曲",
+      "freq": 304,
+      "pct": 22.9
+    },
+    {
+      "herb": "栀子",
+      "freq": 275,
+      "pct": 20.7
+    },
+    {
+      "herb": "僵蚕",
+      "freq": 269,
+      "pct": 20.3
+    },
+    {
+      "herb": "山楂",
+      "freq": 268,
+      "pct": 20.2
+    },
+    {
+      "herb": "石菖蒲",
+      "freq": 264,
+      "pct": 19.9
+    },
+    {
+      "herb": "麦芽",
+      "freq": 257,
+      "pct": 19.4
+    }
+  ],
+  "top_transmission_targets": [
+    {
+      "target_syndrome": "脾肾阳虚证",
+      "freq": 60,
+      "pct": 4.5
+    },
+    {
+      "target_syndrome": "气阴两虚证",
+      "freq": 42,
+      "pct": 3.2
+    },
+    {
+      "target_syndrome": "内闭外脱证",
+      "freq": 38,
+      "pct": 2.9
+    },
+    {
+      "target_syndrome": "气阴两虚，虚风内动证",
+      "freq": 37,
+      "pct": 2.8
+    },
+    {
+      "target_syndrome": "热陷心包证",
+      "freq": 30,
+      "pct": 2.3
+    },
+    {
+      "target_syndrome": "阴虚风动证",
+      "freq": 24,
+      "pct": 1.8
+    },
+    {
+      "target_syndrome": "气阴两伤证",
+      "freq": 23,
+      "pct": 1.7
+    },
+    {
+      "target_syndrome": "热毒内陷心包证",
+      "freq": 21,
+      "pct": 1.6
+    },
+    {
+      "target_syndrome": "痰热蒙蔽心包证",
+      "freq": 21,
+      "pct": 1.6
+    },
+    {
+      "target_syndrome": "心脾两虚证",
+      "freq": 21,
+      "pct": 1.6
+    }
+  ],
+  "top_confounding_syndromes": [
+    {
+      "syndrome": "癫痫（痰痫）",
+      "freq": 44,
+      "pct": 3.3
+    },
+    {
+      "syndrome": "积滞（乳食内积证）",
+      "freq": 33,
+      "pct": 2.5
+    },
+    {
+      "syndrome": "阴虚内热证",
+      "freq": 33,
+      "pct": 2.5
+    },
+    {
+      "syndrome": "食积化热证",
+      "freq": 27,
+      "pct": 2.0
+    },
+    {
+      "syndrome": "阴虚风动证",
+      "freq": 26,
+      "pct": 2.0
+    },
+    {
+      "syndrome": "心脾两虚证",
+      "freq": 25,
+      "pct": 1.9
+    },
+    {
+      "syndrome": "癫痫（痫证）",
+      "freq": 24,
+      "pct": 1.8
+    },
+    {
+      "syndrome": "阴虚火旺证",
+      "freq": 22,
+      "pct": 1.7
+    }
+  ],
+  "top_acupoints": [
+    {
+      "acupoint": "足三里",
+      "freq": 1028,
+      "pct": 77.5
+    },
+    {
+      "acupoint": "中脘",
+      "freq": 742,
+      "pct": 56.0
+    },
+    {
+      "acupoint": "神阙",
+      "freq": 619,
+      "pct": 46.7
+    },
+    {
+      "acupoint": "脾俞",
+      "freq": 602,
+      "pct": 45.4
+    },
+    {
+      "acupoint": "涌泉",
+      "freq": 462,
+      "pct": 34.8
+    },
+    {
+      "acupoint": "大椎",
+      "freq": 290,
+      "pct": 21.9
+    },
+    {
+      "acupoint": "神门",
+      "freq": 277,
+      "pct": 20.9
+    },
+    {
+      "acupoint": "胃俞",
+      "freq": 264,
+      "pct": 19.9
+    },
+    {
+      "acupoint": "天枢",
+      "freq": 232,
+      "pct": 17.5
+    },
+    {
+      "acupoint": "曲池",
+      "freq": 203,
+      "pct": 15.3
+    }
+  ]
+}

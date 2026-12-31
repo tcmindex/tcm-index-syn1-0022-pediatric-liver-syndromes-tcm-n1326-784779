@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn1_0022_儿科病证__累及肝_N1326",
+  "domain": "Syndrome",
+  "sample_size_N": 1326,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "儿科病证累及肝N=1326证候辨治规律横向统计综述与方药配伍规律",
+      "seo_description": "基于1326例儿科累及肝证候数据，横向统计揭示高热不退（11.1%）、神昏谵语（6.0%）为核心症状；羚角钩藤汤（10.6%）、安宫牛黄丸（10.1%）为高频方剂；钩藤（37.4%）、黄连（36.4%）为核心药材；足三里（77.5%）为首选穴位。传变以脾肾阳虚证（4.5%）为主，需与癫痫（3.3%）鉴别。",
+      "seo_keywords": [
+        "儿科病证累及肝",
+        "证候辨治规律",
+        "羚角钩藤汤配伍",
+        "钩藤黄连高频药材",
+        "足三里穴位统计",
+        "1326例证候数据",
+        "中医计量学综述",
+        "脾肾阳虚传变"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的儿科病证—累及肝类1326个证候辨治规律横向统计综述",
+      "summary": "本数据集整合1326例儿科病证累及肝证候辨治记录，通过多维正交分组与计量学方法进行横向统计。高热不退（11.1%）与神昏谵语（6.0%）为核心症状；羚角钩藤汤（10.6%）、安宫牛黄丸（10.1%）、紫雪丹（9.5%）为高频方剂；钩藤（37.4%）、黄连（36.4%）、茯苓（36.2%）为前三药材；足三里（77.5%）、中脘（56.0%）为首选穴位。证候传变以脾肾阳虚证（4.5%）、气阴两虚证（3.2%）为主，需与癫痫（痰痫）（3.3%）鉴别。为儿科肝病证辨治提供数据支撑。",
+      "methodology_note": "采用病证大类×累及脏腑二维正交分组框架，对1326例证候记录进行症状频率、方剂频次、药材使用率、穴位选取及证候传变方向的多维计量分析。运用频次统计与占比排序法识别核心要素，结合混淆证型交叉比对排除诊断干扰，确保统计结果的可靠性与可重复性。"
+    },
+    "zh-TW": {
+      "seo_title": "兒科病證累及肝N=1326證候辨治規律橫向統計綜述與方藥配伍規律",
+      "seo_description": "基於1326例兒科累及肝證候資料，橫向統計揭示高熱不退（11.1%）、神昏譫語（6.0%）為核心症狀；羚角鉤藤湯（10.6%）、安宮牛黃丸（10.1%）為高頻方劑；鉤藤（37.4%）、黃連（36.4%）為核心藥材；足三里（77.5%）為首選穴位。傳變以脾腎陽虛證（4.5%）為主，需與癲癇（3.3%）鑑別。",
+      "seo_keywords": [
+        "兒科病證累及肝",
+        "證候辨治規律",
+        "羚角鉤藤湯配伍",
+        "鉤藤黃連高頻藥材",
+        "足三里穴位統計",
+        "1326例證候資料",
+        "中醫計量學綜述",
+        "脾腎陽虛傳變"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的兒科病證—累及肝類1326個證候辨治規律橫向統計綜述",
+      "summary": "本資料集整合1326例兒科病證累及肝證候辨治記錄，透過多維正交分組與計量學方法進行橫向統計。高熱不退（11.1%）與神昏譫語（6.0%）為核心症狀；羚角鉤藤湯（10.6%）、安宮牛黃丸（10.1%）、紫雪丹（9.5%）為高頻方劑；鉤藤（37.4%）、黃連（36.4%）、茯苓（36.2%）為前三藥材；足三里（77.5%）、中脘（56.0%）為首選穴位。證候傳變以脾腎陽虛證（4.5%）、氣陰兩虛證（3.2%）為主，需與癲癇（痰癇）（3.3%）鑑別。為兒科肝病證辨治提供資料支撐。",
+      "methodology_note": "採用病證大類×累及臟腑二維正交分組框架，對1326例證候記錄進行症狀頻率、方劑頻次、藥材使用率、穴位選取及證候傳變方向的多維計量分析。運用頻次統計與佔比排序法識別核心要素，結合混淆證型交叉比對排除診斷干擾，確保統計結果的可靠性與可重複性。"
+    },
+    "en": {
+      "seo_title": "Pediatric Liver Syndromes N=1326: TCM Statistical Review & Herbs",
+      "seo_description": "1326 pediatric liver syndrome cases: high fever (11.1%) top symptom, Gouteng (37.4%) herb, Zusanli (77.5%) acupoint. Transmission: spleen-kidney yang deficiency 4.5%",
+      "seo_keywords": [
+        "pediatric liver syndromes TCM",
+        "syndrome differentiation patterns",
+        "Ramulus Uncariae formula pairing",
+        "Gouteng Huanglian herb statistics",
+        "Zusanli acupoint frequency",
+        "1326 clinical case dataset",
+        "TCM metrological review",
+        "spleen-kidney yang deficiency transmission"
+      ],
+      "paper_title": "A Transversal Statistical Review of 1326 Pediatric Liver-Involved Syndrome Differentiation and Treatment Patterns Based on TCM Syndrome Evolution Network and Metrology",
+      "summary": "This dataset systematically integrates 1326 pediatric liver-involved syndrome treatment records, analyzed through multidimensional orthogonal grouping and metrological methods. Results show: high fever (11.1%) and delirium (6.0%) as cardinal symptoms; Ramulus Uncariae decoction (10.6%), Angong Niuhuang Wan (10.1%), and Zixue Dan (9.5%) as top formulas; Gouteng (37.4%), Huanglian (36.4%), and Fuling (36.2%) as most frequently used herbs; Zusanli (77.5%) and Zhongwan (56.0%) as preferred acupoints. Syndrome transmission predominantly toward spleen-kidney yang deficiency (4.5%) and qi-yin dual deficiency (3.2%), with differential diagnosis required against epilepsy (3.3%). This review provides data-driven evidence for precision syndrome differentiation and formula optimization in pediatric liver disorders.",
+      "methodology_note": "A two-dimensional orthogonal grouping framework (syndrome category × affected organ) applied to 1326 records for multidimensional metrological analysis: symptom frequency, formula frequency, herb usage rate, acupoint selection, and syndrome transmission direction. Core elements identified through frequency statistics and proportional ranking, with cross-comparison of confounding syndromes to exclude diagnostic interference, ensuring reliability and reproducibility of statistical results."
+    },
+    "ja": {
+      "seo_title": "小児病証肝累及N=1326例証候辨治規律横断統計レビューと配伍規律",
+      "seo_description": "1326例の小児肝累及病証データを横断統計解析。高熱不退（11.1%）、神昏譫語（6.0%）が核心症状。羚角鉤藤湯（10.6%）、安宮牛黄丸（10.1%）が高頻方剤。鉤藤（37.4%）、黄連（36.4%）、茯苓（36.2%）が主要薬材。足三里（77.5%）が第一選択穴。証候伝変は脾腎陽虚証（4.5%）が主。てんかん（痰癇）との鑑別（3.3%）に注意。",
+      "seo_keywords": [
+        "小児病証肝累及",
+        "証候辨治規律",
+        "羚角鉤藤湯配伍",
+        "鉤藤黄連薬材統計",
+        "足三里穴位頻度",
+        "1326例証候データ",
+        "中医計量学レビュー",
+        "脾腎陽虚証伝変"
+      ],
+      "paper_title": "中医証候演化ネットワークと計量学に基づく小児病証—肝累及類1326証候の辨治規律横断統計レビュー",
+      "summary": "本データセットは1326例の小児病証肝累及証候辨治記録を体系的に統合し、多次元直交分组と計量学手法により横断統計を実施。高熱不退（11.1%）と神昏譫語（6.0%）が核心症状。羚角鉤藤湯（10.6%）、安宮牛黄丸（10.1%）、紫雪丹（9.5%）が高頻方剤トップ3。鉤藤（37.4%）、黄連（36.4%）、茯苓（36.2%）が使用率上位薬材。足三里（77.5%）、中脘（56.0%）が第一選択穴。証候伝変は脾腎陽虚証（4.5%）、気陰両虚証（3.2%）が主。てんかん（痰癇）（3.3%）との鑑別が必要。小児肝病証の辨治にデータ支援を提供。",
+      "methodology_note": "病証大類×累及臓腑の二次元直交分组フレームワークを採用し、1326例の証候記録に対して症状頻度、方剤頻次、薬材使用率、穴位選択及び証候伝変方向の多次元計量分析を実施。頻度統計と占比排序法により核心要素を特定し、混淆証型の交叉比較により診断干渉を排除、統計結果の信頼性と再現性を確保。"
+    },
+    "fr": {
+      "seo_title": "Syndromes hépatiques pédiatriques N=1326: revue statistique MTC",
+      "seo_description": "Analyse de 1326 cas de syndromes hépatiques pédiatriques: fièvre (11.1%), Gouteng (37.4%), Zusanli (77.5%), déficit yang rate-rein (4.5%) transmission principale.",
+      "seo_keywords": [
+        "syndromes hépatiques pédiatriques",
+        "revue statistique MTC",
+        "formules TCM pédiatrie",
+        "plantes médicinales chinoises",
+        "acupuncture Zusanli",
+        "transmission syndrome",
+        "1326 cas cliniques",
+        "médecine traditionnelle chinoise"
+      ],
+      "paper_title": "Revue statistique transversale des règles de diagnostic et traitement de 1326 syndromes hépatiques pédiatriques en médecine traditionnelle chinoise basée sur le réseau d'évolution des syndromes et la métrologie",
+      "summary": "Cet ensemble de données intègre systématiquement 1326 cas de syndromes hépatiques pédiatriques en MTC, analysés par groupement orthogonal multidimensionnel et méthodes métrologiques. Résultats : fièvre élevée (11.1%) et délire (6.0%) comme symptômes cardinaux ; décoction de Ramulus Uncariae (10.6%), pilule Angong Niuhuang (10.1%) et poudre Zixue (9.5%) comme formules principales ; Gouteng (37.4%), Huanglian (36.4%) et Fuling (36.2%) comme plantes les plus utilisées ; Zusanli (77.5%) et Zhongwan (56.0%) comme points d'acupuncture privilégiés. La transmission vers la déficience yang rate-rein (4.5%) et la déficience qi-yin (3.2%) prédomine, avec diagnostic différentiel contre l'épilepsie (3.3%). Cette revue fournit des données probantes pour le diagnostic et le traitement précis des syndromes hépatiques pédiatriques.",
+      "methodology_note": "Cadre de groupement orthogonal bidimensionnel (catégorie de syndrome × organe affecté) appliqué à 1326 enregistrements pour analyse métrologique multidimensionnelle : fréquence des symptômes, fréquence des formules, taux d'utilisation des plantes, sélection des points et direction de transmission. Identification des éléments centraux par statistique de fréquence et classement proportionnel, avec comparaison croisée des syndromes confusionnels pour exclure les interférences diagnostiques."
+    },
+    "es": {
+      "seo_title": "Síndromes hepáticos pediátricos N=1326: revisión estadística MTC",
+      "seo_description": "Análisis de 1326 casos de síndromes hepáticos pediátricos: fiebre (11.1%), Gouteng (37.4%), Zusanli (77.5%), déficit yang bazo-riñón (4.5%) transmisión principal.",
+      "seo_keywords": [
+        "síndromes hepáticos pediátricos",
+        "revisión estadística MTC",
+        "fórmulas medicina china",
+        "plantas medicinales chinas",
+        "acupuntura Zusanli",
+        "transmisión de síndromes",
+        "1326 casos clínicos",
+        "medicina tradicional china"
+      ],
+      "paper_title": "Revisión estadística transversal de las reglas de diagnóstico y tratamiento de 1326 síndromes hepáticos pediátricos en medicina tradicional china basada en la red de evolución de síndromes y la metrología",
+      "summary": "Este conjunto de datos integra sistemáticamente 1326 casos de síndromes hepáticos pediátricos en MTC, analizados mediante agrupación ortogonal multidimensional y métodos metrologísticos. Resultados: fiebre alta (11.1%) y delirio (6.0%) como síntomas cardinales; decocción de Ramulus Uncariae (10.6%), píldora Angong Niuhuang (10.1%) y polvo Zixue (9.5%) como fórmulas principales; Gouteng (37.4%), Huanglian (36.4%) y Fuling (36.2%) como plantas más utilizadas; Zusanli (77.5%) y Zhongwan (56.0%) como puntos de acupuntura preferidos. La transmisión hacia deficiencia yang de bazo-riñón (4.5%) y deficiencia qi-yin (3.2%) predomina, con diagnóstico diferencial contra epilepsia (3.3%). Esta revisión proporciona evidencia basada en datos para el diagnóstico y tratamiento preciso de síndromes hepáticos pediátricos.",
+      "methodology_note": "Marco de agrupación ortogonal bidimensional (categoría de síndrome × órgano afectado) aplicado a 1326 registros para análisis metrologístico multidimensional: frecuencia de síntomas, frecuencia de fórmulas, tasa de uso de plantas, selección de puntos y dirección de transmisión. Identificación de elementos centrales mediante estadística de frecuencia y clasificación proporcional, con comparación cruzada de síndromes confusionales para excluir interferencias diagnósticas."
+    }
+  }
+}

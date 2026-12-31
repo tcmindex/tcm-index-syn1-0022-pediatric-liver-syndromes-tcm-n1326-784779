@@ -1,0 +1,29 @@
+{
+  "title": "A Transversal Statistical Review of 1326 Pediatric Liver-Involved Syndrome Differentiation and Treatment Patterns Based on TCM Syndrome Evolution Network and Metrology",
+  "upload_type": "dataset",
+  "description": "TCM Index structured review topic tcm-paper-syn1-0022-pediatric-liver-syndromes-tcm-n1326-784779 (domain=syndrome, N=1326). Aggregate-only bibliometric statistics; no patient-level data.",
+  "creators": [
+    {
+      "name": "TRANSCEND DATA LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "traditional-chinese-medicine",
+    "syndrome",
+    "computational-tcm",
+    "bibliometrics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.57967/hf/12804",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25631330",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ]
+}
